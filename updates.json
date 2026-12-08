@@ -3,7 +3,7 @@
     "crg-local-filesystem-links@pinocchio": {
       "updates": [
         {
-          "version": "0.0.12",
+          "version": "0.0.13",
           "update_link": "https://github.com/tino582/crg-filelinks-dist/releases/download/v0.0.13/crg_filelinks.xpi"
         }
       ]
